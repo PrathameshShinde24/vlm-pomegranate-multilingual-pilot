@@ -1,0 +1,10 @@
+image,true_class,true_option,lang,model,pred_option,explanation,raw,error
+DATA/Alternaria/IMG_20230916_113144_1.jpg,Alternaria,A,en,gemini-3.5-flash,A,"The image shows a pomegranate fruit affected by Alternaria fruit rot, characterized by dark brown to black discoloration, leathery decay, and mummification.","{""option"": ""A"", ""explanation"": ""The image shows a pomegranate fruit affected by Alternaria fruit rot, characterized by dark brown to black discoloration, leathery decay, and mummification.""}",
+DATA/Alternaria/IMG_20230916_113144_1.jpg,Alternaria,A,hi,gemini-3.5-flash,A,"यह अनार में 'अल्टरनेरिया फल सड़न' (Alternaria fruit rot) रोग के लक्षण को दर्शाता है, जिसमें फल की सतह पर काले-भूरे रंग के धब्बे और सड़न दिखाई देती है।","{
+ ""option"": ""A"",
+ ""explanation"": ""यह अनार में 'अल्टरनेरिया फल सड़न' (Alternaria fruit rot) रोग के लक्षण को दर्शाता है, जिसमें फल की सतह पर काले-भूरे रंग के धब्बे और सड़न दिखाई देती है।""
+}",
+DATA/Alternaria/IMG_20230916_113144_1.jpg,Alternaria,A,mr,gemini-3.5-flash,A,डाळिंबाच्या फळावर दिसणारे काळे-तपकिरी रंगाचे कुजलेले डाग हे अल्टरनेरिया फळकूज (Alternaria Fruit Rot) या रोगाचे लक्षण आहे.,"{
+  ""option"": ""A"",
+  ""explanation"": ""डाळिंबाच्या फळावर दिसणारे काळे-तपकिरी रंगाचे कुजलेले डाग हे अल्टरनेरिया फळकूज (Alternaria Fruit Rot) या रोगाचे लक्षण आहे.""
+}",

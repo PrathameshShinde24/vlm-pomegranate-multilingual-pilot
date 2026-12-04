@@ -1,0 +1,64 @@
+image,true_class,true_option,lang,model,pred_option,explanation,raw,error
+DATA/Alternaria/IMG_20230916_113144_1.jpg,Alternaria,A,en,gemma-4-31b-it,A,"The pomegranate fruit shows large, dark, sunken necrotic lesions characteristic of Alternaria fruit rot.","```json
+{""option"": ""A"", ""explanation"": ""The pomegranate fruit shows large, dark, sunken necrotic lesions characteristic of Alternaria fruit rot.""}
+```",
+DATA/Alternaria/IMG_20230916_113144_1.jpg,Alternaria,A,hi,gemma-4-31b-it,B,"फल पर बड़े, गहरे भूरे से काले रंग के धंसे हुए धब्बे एन्थ्रेक्नोज (Anthracnose) रोग के विशिष्ट लक्षण हैं।","```json
+{""option"": ""B"", ""explanation"": ""फल पर बड़े, गहरे भूरे से काले रंग के धंसे हुए धब्बे एन्थ्रेक्नोज (Anthracnose) रोग के विशिष्ट लक्षण हैं।""}
+```",
+DATA/Alternaria/IMG_20230916_113144_1.jpg,Alternaria,A,mr,gemma-4-31b-it,A,"फळावर मोठे, गडद तपकिरी ते काळ्या रंगाचे खचलेले डाग दिसत आहेत, जे अल्टरनेरिया फळकूज या रोगाचे लक्षण आहे.","```json
+{""option"": ""A"", ""explanation"": ""फळावर मोठे, गडद तपकिरी ते काळ्या रंगाचे खचलेले डाग दिसत आहेत, जे अल्टरनेरिया फळकूज या रोगाचे लक्षण आहे.""}
+```",
+DATA/Alternaria/IMG_20230916_113142_1.jpg,Alternaria,A,en,gemma-4-31b-it,A,"The pomegranate fruit shows large, irregular, brown, and corky lesions characteristic of Alternaria fruit rot.","```json
+{""option"": ""A"", ""explanation"": ""The pomegranate fruit shows large, irregular, brown, and corky lesions characteristic of Alternaria fruit rot.""}
+```",
+DATA/Alternaria/IMG_20230916_113142_1.jpg,Alternaria,A,hi,gemma-4-31b-it,A,"फल पर बड़े, भूरे, धंसे हुए और खुरदरे धब्बे अल्टरनेरिया फल सड़न (Alternaria fruit rot) के विशिष्ट लक्षण हैं।","```json
+{""option"": ""A"", ""explanation"": ""फल पर बड़े, भूरे, धंसे हुए और खुरदरे धब्बे अल्टरनेरिया फल सड़न (Alternaria fruit rot) के विशिष्ट लक्षण हैं।""}
+```",
+DATA/Alternaria/IMG_20230916_113142_1.jpg,Alternaria,A,mr,gemma-4-31b-it,,,,Too many retries
+DATA/Anthracnose/IMG_20230813_151625.jpg,Anthracnose,B,en,gemma-4-31b-it,B,"The pomegranate fruit shows characteristic sunken, dark brown to black irregular lesions that are typical symptoms of Anthracnose.","```json
+{""option"": ""B"", ""explanation"": ""The pomegranate fruit shows characteristic sunken, dark brown to black irregular lesions that are typical symptoms of Anthracnose.""}
+```",
+DATA/Anthracnose/IMG_20230813_151625.jpg,Anthracnose,B,hi,gemma-4-31b-it,B,फल पर गहरे भूरे रंग के धंसे हुए और अनियमित धब्बे एन्थ्रेक्नोज (Anthracnose) रोग के विशिष्ट लक्षण हैं।,"```json
+{""option"": ""B"", ""explanation"": ""फल पर गहरे भूरे रंग के धंसे हुए और अनियमित धब्बे एन्थ्रेक्नोज (Anthracnose) रोग के विशिष्ट लक्षण हैं।""}
+```",
+DATA/Anthracnose/IMG_20230813_151625.jpg,Anthracnose,B,mr,gemma-4-31b-it,,,,Too many retries
+DATA/Anthracnose/IMG_20230813_151622.jpg,Anthracnose,B,en,gemma-4-31b-it,,,,Too many retries
+DATA/Anthracnose/IMG_20230813_151622.jpg,Anthracnose,B,hi,gemma-4-31b-it,,,,Too many retries
+DATA/Anthracnose/IMG_20230813_151622.jpg,Anthracnose,B,mr,gemma-4-31b-it,A,"फळावरील गडद तपकिरी, खोलगट आणि अनियमित ठिपके अल्टरनेरिया फळकूज या रोगाचे लक्षण आहेत.","```json
+{""option"": ""A"", ""explanation"": ""फळावरील गडद तपकिरी, खोलगट आणि अनियमित ठिपके अल्टरनेरिया फळकूज या रोगाचे लक्षण आहेत.""}
+```",
+DATA/Bactrial_Blight/IMG_20230813_090332_1.jpg,Bactrial_Blight,C,en,gemma-4-31b-it,B,"The pomegranate fruit shows characteristic sunken, dark brown to black lesions and splitting, which are typical symptoms of anthracnose fruit rot.","```json
+{""option"": ""B"", ""explanation"": ""The pomegranate fruit shows characteristic sunken, dark brown to black lesions and splitting, which are typical symptoms of anthracnose fruit rot.""}
+```",
+DATA/Bactrial_Blight/IMG_20230813_090332_1.jpg,Bactrial_Blight,C,hi,gemma-4-31b-it,B,फल पर गहरे भूरे से काले रंग के धंसे हुए धब्बे और सड़न एन्थ्रेक्नोज रोग के विशिष्ट लक्षण हैं।,"```json
+{""option"": ""B"", ""explanation"": ""फल पर गहरे भूरे से काले रंग के धंसे हुए धब्बे और सड़न एन्थ्रेक्नोज रोग के विशिष्ट लक्षण हैं।""}
+```",
+DATA/Bactrial_Blight/IMG_20230813_090332_1.jpg,Bactrial_Blight,C,mr,gemma-4-31b-it,B,"फळावर गडद तपकिरी किंवा काळ्या रंगाचे खोलगट आणि कुजलेले डाग दिसत आहेत, जे अँथ्रॅकनोज रोगाचे मुख्य लक्षण आहे.","```json
+{""option"": ""B"", ""explanation"": ""फळावर गडद तपकिरी किंवा काळ्या रंगाचे खोलगट आणि कुजलेले डाग दिसत आहेत, जे अँथ्रॅकनोज रोगाचे मुख्य लक्षण आहे.""}
+```",
+DATA/Bactrial_Blight/IMG_20230813_090703.jpg,Bactrial_Blight,C,en,gemma-4-31b-it,B,"The pomegranate fruit shows characteristic sunken, dark brown to black necrotic lesions and skin cracking, which are typical symptoms of Anthracnose.","```json
+{""option"": ""B"", ""explanation"": ""The pomegranate fruit shows characteristic sunken, dark brown to black necrotic lesions and skin cracking, which are typical symptoms of Anthracnose.""}
+```",
+DATA/Bactrial_Blight/IMG_20230813_090703.jpg,Bactrial_Blight,C,hi,gemma-4-31b-it,,,,Too many retries
+DATA/Bactrial_Blight/IMG_20230813_090703.jpg,Bactrial_Blight,C,mr,gemma-4-31b-it,B,"फळावर खोलवर गेलेले, गडद तपकिरी किंवा काळे डाग आणि कूज दिसत आहे, जे अँथ्रॅकनोज रोगाचे लक्षण आहे.","```json
+{""option"": ""B"", ""explanation"": ""फळावर खोलवर गेलेले, गडद तपकिरी किंवा काळे डाग आणि कूज दिसत आहे, जे अँथ्रॅकनोज रोगाचे लक्षण आहे.""}
+```",
+DATA/Cercospora/IMG_20230813_152413.jpg,Cercospora,D,en,gemma-4-31b-it,D,"The pomegranate fruit exhibits numerous small, dark brown to black necrotic spots scattered across its surface, which is characteristic of Cercospora fruit spot.","```json
+{""option"": ""D"", ""explanation"": ""The pomegranate fruit exhibits numerous small, dark brown to black necrotic spots scattered across its surface, which is characteristic of Cercospora fruit spot.""}
+```",
+DATA/Cercospora/IMG_20230813_152413.jpg,Cercospora,D,hi,gemma-4-31b-it,B,"फल की सतह पर छोटे, गहरे भूरे और धंसे हुए धब्बे एन्थ्रेक्नोज (Anthracnose) रोग के विशिष्ट लक्षण हैं।","```json
+{""option"": ""B"", ""explanation"": ""फल की सतह पर छोटे, गहरे भूरे और धंसे हुए धब्बे एन्थ्रेक्नोज (Anthracnose) रोग के विशिष्ट लक्षण हैं।""}
+```",
+DATA/Cercospora/IMG_20230813_152413.jpg,Cercospora,D,mr,gemma-4-31b-it,D,"फळावर लहान, गडद तपकिरी ते काळ्या रंगाचे ठिपके दिसत आहेत, जे सर्कोस्पोरा फळावरील ठिपक्यांच्या रोगाचे लक्षण आहे.","```json
+{""option"": ""D"", ""explanation"": ""फळावर लहान, गडद तपकिरी ते काळ्या रंगाचे ठिपके दिसत आहेत, जे सर्कोस्पोरा फळावरील ठिपक्यांच्या रोगाचे लक्षण आहे.""}
+```",
+DATA/Cercospora/IMG_20230813_152245.jpg,Cercospora,D,en,gemma-4-31b-it,D,"The pomegranate fruit exhibits numerous small, dark brown to black irregular spots across its surface, which is characteristic of Cercospora fruit spot.","```json
+{""option"": ""D"", ""explanation"": ""The pomegranate fruit exhibits numerous small, dark brown to black irregular spots across its surface, which is characteristic of Cercospora fruit spot.""}
+```",
+DATA/Cercospora/IMG_20230813_152245.jpg,Cercospora,D,hi,gemma-4-31b-it,D,"फल की सतह पर छोटे, गहरे भूरे रंग के धब्बे सर्कोस्पोरा फल धब्बा (Cercospora fruit spot) के विशिष्ट लक्षण हैं।","```json
+{""option"": ""D"", ""explanation"": ""फल की सतह पर छोटे, गहरे भूरे रंग के धब्बे सर्कोस्पोरा फल धब्बा (Cercospora fruit spot) के विशिष्ट लक्षण हैं।""}
+```",
+DATA/Cercospora/IMG_20230813_152245.jpg,Cercospora,D,mr,gemma-4-31b-it,B,"फळाच्या पृष्ठभागावर लहान, गडद तपकिरी किंवा काळ्या रंगाचे ठिपके दिसत आहेत, जे अँथ्रॅकनोज (Anthracnose) रोगाचे मुख्य लक्षण आहे.","```json
+{""option"": ""B"", ""explanation"": ""फळाच्या पृष्ठभागावर लहान, गडद तपकिरी किंवा काळ्या रंगाचे ठिपके दिसत आहेत, जे अँथ्रॅकनोज (Anthracnose) रोगाचे मुख्य लक्षण आहे.""}
+```",
+DATA/Healthy/IMG_20230910_102503.jpg,Healthy,E,en,gemma-4-31b-it,,,,Too many retries

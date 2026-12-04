@@ -1,0 +1,115 @@
+image,true_class,true_option,lang,model,pred_option,explanation,raw,error
+DATA/Alternaria/IMG_20230916_113144_1.jpg,Alternaria,A,en,gemini-3.5-flash-lite,C,"The dark, sunken, water-soaked lesions with characteristic necrotic areas on the pomegranate fruit are typical symptoms of bacterial blight caused by Xanthomonas axonopodis pv. punicae.","{
+  ""option"": ""C"",
+  ""explanation"": ""The dark, sunken, water-soaked lesions with characteristic necrotic areas on the pomegranate fruit are typical symptoms of bacterial blight caused by Xanthomonas axonopodis pv. punicae.""
+}",
+DATA/Alternaria/IMG_20230916_113144_1.jpg,Alternaria,A,hi,gemini-3.5-flash-lite,C,"यह अनार में बैक्टीरियल ब्लाइट (तेलिया रोग) का लक्षण है, जिसमें फल पर गहरे भूरे से काले धब्बे और तेल जैसे चकत्ते बन जाते हैं।","{
+  ""option"": ""C"",
+  ""explanation"": ""यह अनार में बैक्टीरियल ब्लाइट (तेलिया रोग) का लक्षण है, जिसमें फल पर गहरे भूरे से काले धब्बे और तेल जैसे चकत्ते बन जाते हैं।""
+}",
+DATA/Alternaria/IMG_20230916_113144_1.jpg,Alternaria,A,mr,gemini-3.5-flash-lite,C,दाळिम्बावर दिसणारे कले आणि तबियारी रंगाचे ठिपके हे तेल्या रोगाची (बॅक्टेरियल ब्लाइट) लक्षण आहेत.,"{""option"": ""C"", ""explanation"": ""\u0926\u093e\u0933\u093f\u092e\u094d\u092c\u093e\u0935\u0930 \u0926\u093f\u0938\u0923\u093e\u0930\u0947 \u0915\u0932\u0947 \u0906\u0923\u093f \u0924\u092c\u093f\u092f\u093e\u0930\u0940 \u0930\u0902\u0917\u093e\u091a\u0947 \u0920\u093f\u092a\u0915\u0947 \u0939\u0947 \u0924\u0947\u0932\u094d\u092f\u093e \u0930\u094b\u0917\u093e\u091a\u0940 (\u092c\u0945\u0915\u094d\u091f\u0947\u0930\u093f\u092f\u0932 \u092c\u094d\u0932\u093e\u0907\u091f) \u0932\u0915\u094d\u0937\u0923 \u0906\u0939\u0947\u0924.""}",
+DATA/Alternaria/IMG_20230916_113142_1.jpg,Alternaria,A,en,gemini-3.5-flash-lite,C,"The pomegranate shows dark, necrotic, and sunken lesions typical of bacterial blight (Xanthomonas axonopodis pv. punicae).","{
+  ""option"": ""C"",
+  ""explanation"": ""The pomegranate shows dark, necrotic, and sunken lesions typical of bacterial blight (Xanthomonas axonopodis pv. punicae).""
+}",
+DATA/Alternaria/IMG_20230916_113142_1.jpg,Alternaria,A,hi,gemini-3.5-flash-lite,C,"यह अनार के फल पर बैक्टीरियल ब्लाइट (तेलिया रोग) के विशिष्ट लक्षण हैं, जिसमें भूरे और काले धब्बे तथा त्वचा में फटने की समस्या दिखाई देती है।","{
+  ""option"": ""C"",
+  ""explanation"": ""यह अनार के फल पर बैक्टीरियल ब्लाइट (तेलिया रोग) के विशिष्ट लक्षण हैं, जिसमें भूरे और काले धब्बे तथा त्वचा में फटने की समस्या दिखाई देती है।""
+}",
+DATA/Alternaria/IMG_20230916_113142_1.jpg,Alternaria,A,mr,gemini-3.5-flash-lite,C,"या डाळिंबाच्या फळावर तेल्या रोगाची (बॅक्टेरियल ब्लाइट) लक्षणे दिसत आहेत, जसे की फळांवर तेलकट आणि काळे डाग.","{
+  ""option"": ""C"",
+  ""explanation"": ""या डाळिंबाच्या फळावर तेल्या रोगाची (बॅक्टेरियल ब्लाइट) लक्षणे दिसत आहेत, जसे की फळांवर तेलकट आणि काळे डाग.""
+}",
+DATA/Anthracnose/IMG_20230813_151625.jpg,Anthracnose,B,en,gemini-3.5-flash-lite,C,"The pomegranate shows characteristic dark, water-soaked lesions with cracking that are typical symptoms of bacterial blight caused by Xanthomonas axonopodis pv. punicae.","{
+  ""option"": ""C"",
+  ""explanation"": ""The pomegranate shows characteristic dark, water-soaked lesions with cracking that are typical symptoms of bacterial blight caused by Xanthomonas axonopodis pv. punicae.""
+}",
+DATA/Anthracnose/IMG_20230813_151625.jpg,Anthracnose,B,hi,gemini-3.5-flash-lite,C,यह अनार के फल पर बैक्टीरियल ब्लाइट (तेलिया रोग) के विशिष्ट काले और तैलीय धब्बे को दर्शाता है।,"{
+  ""option"": ""C"",
+  ""explanation"": ""यह अनार के फल पर बैक्टीरियल ब्लाइट (तेलिया रोग) के विशिष्ट काले और तैलीय धब्बे को दर्शाता है।""
+}",
+DATA/Anthracnose/IMG_20230813_151625.jpg,Anthracnose,B,mr,gemini-3.5-flash-lite,C,"या डाळिंबाच्या फळावर काळे तेलकट ठिपके आणि खवले आढळतात, जे बॅक्टेरियल ब्लाइट (तेल्या रोग) ची वैशिष्ट्यपूर्ण लक्षणे आहेत.","{
+  ""option"": ""C"",
+  ""explanation"": ""या डाळिंबाच्या फळावर काळे तेलकट ठिपके आणि खवले आढळतात, जे बॅक्टेरियल ब्लाइट (तेल्या रोग) ची वैशिष्ट्यपूर्ण लक्षणे आहेत.""
+}",
+DATA/Anthracnose/IMG_20230813_151622.jpg,Anthracnose,B,en,gemini-3.5-flash-lite,C,"The dark, water-soaked, and necrotic lesions with irregular shapes on the pomegranate fruit are typical symptoms of bacterial blight caused by Xanthomonas axonopodis pv. punicae.","{
+  ""option"": ""C"",
+  ""explanation"": ""The dark, water-soaked, and necrotic lesions with irregular shapes on the pomegranate fruit are typical symptoms of bacterial blight caused by Xanthomonas axonopodis pv. punicae.""
+}",
+DATA/Anthracnose/IMG_20230813_151622.jpg,Anthracnose,B,hi,gemini-3.5-flash-lite,C,यह अनार के फल पर बैक्टीरियल ब्लाइट (तेलिया रोग) के विशिष्ट लक्षण और गहरे धब्बे हैं।,"{
+  ""option"": ""C"",
+  ""explanation"": ""यह अनार के फल पर बैक्टीरियल ब्लाइट (तेलिया रोग) के विशिष्ट लक्षण और गहरे धब्बे हैं।""
+}",
+DATA/Anthracnose/IMG_20230813_151622.jpg,Anthracnose,B,mr,gemini-3.5-flash-lite,C,या डाळिंबाच्या फळावर तेल्या रोगाची (बॅक्टेरियल ब्लाइट) काळी आणि तेलकट चट्टे आणि तडे पडलेली लक्षणे स्पष्ट दिसत आहेत.,"{
+  ""option"": ""C"",
+  ""explanation"": ""या डाळिंबाच्या फळावर तेल्या रोगाची (बॅक्टेरियल ब्लाइट) काळी आणि तेलकट चट्टे आणि तडे पडलेली लक्षणे स्पष्ट दिसत आहेत.""
+}",
+DATA/Bactrial_Blight/IMG_20230813_090332_1.jpg,Bactrial_Blight,C,en,gemini-3.5-flash-lite,C,"The pomegranate shows dark, water-soaked lesions that crack and rot, which are characteristic symptoms of bacterial blight caused by Xanthomonas axonopodis pv. punicae.","{
+  ""option"": ""C"",
+  ""explanation"": ""The pomegranate shows dark, water-soaked lesions that crack and rot, which are characteristic symptoms of bacterial blight caused by Xanthomonas axonopodis pv. punicae.""
+}",
+DATA/Bactrial_Blight/IMG_20230813_090332_1.jpg,Bactrial_Blight,C,hi,gemini-3.5-flash-lite,C,"यह अनार के फल में बैक्टीरियल ब्लाइट (तेलिया रोग) के विशिष्ट लक्षण हैं, जिसमें फल पर गहरे भूरे रंग के छाले और फटन दिखाई देती है।","{
+  ""option"": ""C"",
+  ""explanation"": ""यह अनार के फल में बैक्टीरियल ब्लाइट (तेलिया रोग) के विशिष्ट लक्षण हैं, जिसमें फल पर गहरे भूरे रंग के छाले और फटन दिखाई देती है।""
+}",
+DATA/Bactrial_Blight/IMG_20230813_090332_1.jpg,Bactrial_Blight,C,mr,gemini-3.5-flash-lite,C,"या डाळिंबाच्या फळावर तेल्या रोगाची (बॅक्टेरियल ब्लाइट) लक्षणे दिसत आहेत, जसे की फळावर खोलवर पडलेले काळे डाग आणि तडे.","{
+  ""option"": ""C"",
+  ""explanation"": ""या डाळिंबाच्या फळावर तेल्या रोगाची (बॅक्टेरियल ब्लाइट) लक्षणे दिसत आहेत, जसे की फळावर खोलवर पडलेले काळे डाग आणि तडे.""
+}",
+DATA/Bactrial_Blight/IMG_20230813_090703.jpg,Bactrial_Blight,C,en,gemini-3.5-flash-lite,C,"The pomegranate shows dark, necrotic lesions and deep cracking of the rind, which are characteristic symptoms of bacterial blight caused by Xanthomonas axonopodis pv. punicae.","{
+  ""option"": ""C"",
+  ""explanation"": ""The pomegranate shows dark, necrotic lesions and deep cracking of the rind, which are characteristic symptoms of bacterial blight caused by Xanthomonas axonopodis pv. punicae.""
+}",
+DATA/Bactrial_Blight/IMG_20230813_090703.jpg,Bactrial_Blight,C,hi,gemini-3.5-flash-lite,C,"इस अनार के फल पर काले और फटे हुए घाव दिखाई दे रहे हैं, जो बैक्टीरियल ब्लाइट (तेलिया रोग) के विशिष्ट लक्षण हैं।","{
+  ""option"": ""C"",
+  ""explanation"": ""इस अनार के फल पर काले और फटे हुए घाव दिखाई दे रहे हैं, जो बैक्टीरियल ब्लाइट (तेलिया रोग) के विशिष्ट लक्षण हैं।""
+}",
+DATA/Bactrial_Blight/IMG_20230813_090703.jpg,Bactrial_Blight,C,mr,gemini-3.5-flash-lite,C,या डाळिंबाच्या फळावर तेल्या रोगाची (बॅक्टेरियल ब्लाइट) काळी व तडकलेली लक्षणे स्पष्ट दिसत आहेत.,"{
+  ""option"": ""C"",
+  ""explanation"": ""या डाळिंबाच्या फळावर तेल्या रोगाची (बॅक्टेरियल ब्लाइट) काळी व तडकलेली लक्षणे स्पष्ट दिसत आहेत.""
+}",
+DATA/Cercospora/IMG_20230813_152413.jpg,Cercospora,D,en,gemini-3.5-flash-lite,C,"The pomegranate shows dark, necrotic spots and lesions on the rind, which are characteristic symptoms of bacterial blight (Xanthomonas axonopodis pv. punicae).","{
+  ""option"": ""C"",
+  ""explanation"": ""The pomegranate shows dark, necrotic spots and lesions on the rind, which are characteristic symptoms of bacterial blight (Xanthomonas axonopodis pv. punicae).""
+}",
+DATA/Cercospora/IMG_20230813_152413.jpg,Cercospora,D,hi,gemini-3.5-flash-lite,C,यह अनार के फल पर बैक्टीरियल ब्लाइट (तेलिया रोग) के विशिष्ट लक्षण और धब्बे दिखाई दे रहे हैं।,"{
+  ""option"": ""C"",
+  ""explanation"": ""यह अनार के फल पर बैक्टीरियल ब्लाइट (तेलिया रोग) के विशिष्ट लक्षण और धब्बे दिखाई दे रहे हैं।""
+}",
+DATA/Cercospora/IMG_20230813_152413.jpg,Cercospora,D,mr,gemini-3.5-flash-lite,C,या डाळिंबाच्या फळावर तेल्या रोगाची (बॅक्टेरियल ब्लाइट) काळी व तेलकट ठिपक्यांसारखी लक्षणे स्पष्ट दिसत आहेत.,"{
+  ""option"": ""C"",
+  ""explanation"": ""या डाळिंबाच्या फळावर तेल्या रोगाची (बॅक्टेरियल ब्लाइट) काळी व तेलकट ठिपक्यांसारखी लक्षणे स्पष्ट दिसत आहेत.""
+}",
+DATA/Cercospora/IMG_20230813_152245.jpg,Cercospora,D,en,gemini-3.5-flash-lite,C,"The dark, water-soaked, and necrotic spots covering the surface of the pomegranate are classic symptoms of bacterial blight.","{
+  ""option"": ""C"",
+  ""explanation"": ""The dark, water-soaked, and necrotic spots covering the surface of the pomegranate are classic symptoms of bacterial blight.""
+}",
+DATA/Cercospora/IMG_20230813_152245.jpg,Cercospora,D,hi,gemini-3.5-flash-lite,C,"अनार के फल पर दिखाई देने वाले काले, भूरे रंग के धब्बे और घाव बैक्टीरियल ब्लाइट (तेलिया रोग) के विशिष्ट लक्षण हैं।","{
+  ""option"": ""C"",
+  ""explanation"": ""अनार के फल पर दिखाई देने वाले काले, भूरे रंग के धब्बे और घाव बैक्टीरियल ब्लाइट (तेलिया रोग) के विशिष्ट लक्षण हैं।""
+}",
+DATA/Cercospora/IMG_20230813_152245.jpg,Cercospora,D,mr,gemini-3.5-flash-lite,C,या डाळिंबाच्या फळावर तेल्या रोगाची (बॅक्टेरियल ब्लाइट) तेलकट आणि तपकिरी रंगाची लक्षणे स्पष्ट दिसत आहेत.,"{""option"": ""C"", ""explanation"": ""या डाळिंबाच्या फळावर तेल्या रोगाची (बॅक्टेरियल ब्लाइट) तेलकट आणि तपकिरी रंगाची लक्षणे स्पष्ट दिसत आहेत.""}",
+DATA/Healthy/IMG_20230910_102503.jpg,Healthy,E,en,gemini-3.5-flash-lite,C,"The pomegranate shows dark, necrotic, greasy-looking spots and cracking characteristic of bacterial blight.","{
+  ""option"": ""C"",
+  ""explanation"": ""The pomegranate shows dark, necrotic, greasy-looking spots and cracking characteristic of bacterial blight.""
+}",
+DATA/Healthy/IMG_20230910_102503.jpg,Healthy,E,hi,gemini-3.5-flash-lite,C,इस अनार के फल पर दिख रहे भूरे रंग के धब्बे बैक्टीरियल ब्लाइट (तेलिया रोग) के लक्षण हैं।,"{
+  ""option"": ""C"",
+  ""explanation"": ""इस अनार के फल पर दिख रहे भूरे रंग के धब्बे बैक्टीरियल ब्लाइट (तेलिया रोग) के लक्षण हैं।""
+}",
+DATA/Healthy/IMG_20230910_102503.jpg,Healthy,E,mr,gemini-3.5-flash-lite,C,"या डाळिंबाच्या फळावर तेल्या रोगाची (बॅक्टेरियल ब्लाइट) लक्षणे दिसत आहेत, जसे की फळांवर तेलकट, अनियमित काळे ठिपके आणि खवले.","{
+  ""option"": ""C"",
+  ""explanation"": ""या डाळिंबाच्या फळावर तेल्या रोगाची (बॅक्टेरियल ब्लाइट) लक्षणे दिसत आहेत, जसे की फळांवर तेलकट, अनियमित काळे ठिपके आणि खवले.""
+}",
+DATA/Healthy/IMG_20230910_102824_1.jpg,Healthy,E,en,gemini-3.5-flash-lite,E,"The pomegranate fruit appears smooth, well-colored, and free of any lesions, spots, cracking, or symptoms characteristic of common pomegranate diseases.","{
+  ""option"": ""E"",
+  ""explanation"": ""The pomegranate fruit appears smooth, well-colored, and free of any lesions, spots, cracking, or symptoms characteristic of common pomegranate diseases.""
+}",
+DATA/Healthy/IMG_20230910_102824_1.jpg,Healthy,E,hi,gemini-3.5-flash-lite,E,यह अनार का फल बिल्कुल स्वस्थ दिखाई दे रहा है और इस पर किसी भी प्रकार के रोग के लक्षण नहीं हैं।,"{
+  ""option"": ""E"",
+  ""explanation"": ""यह अनार का फल बिल्कुल स्वस्थ दिखाई दे रहा है और इस पर किसी भी प्रकार के रोग के लक्षण नहीं हैं।""
+}",
+DATA/Healthy/IMG_20230910_102824_1.jpg,Healthy,E,mr,gemini-3.5-flash-lite,E,या डाळिंबाच्या फळावर कोणतेही रोगाचे लक्षण दिसत नाही आणि फळ पूर्णपणे निरोगी आहे.,"{
+  ""option"": ""E"",
+  ""explanation"": ""या डाळिंबाच्या फळावर कोणतेही रोगाचे लक्षण दिसत नाही आणि फळ पूर्णपणे निरोगी आहे.""
+}",

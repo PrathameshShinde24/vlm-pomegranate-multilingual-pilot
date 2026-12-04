@@ -1,0 +1,11 @@
+image,true_class,true_option,lang,model,pred_option,explanation,raw,error
+DATA/Alternaria/IMG_20230916_113144_1.jpg,Alternaria,A,en,gemini-3.5-flash,A,The dark brown to black dry rot and shriveling on the pomegranate skin are characteristic symptoms of Alternaria fruit rot.,"{""option"": ""A"", ""explanation"": ""The dark brown to black dry rot and shriveling on the pomegranate skin are characteristic symptoms of Alternaria fruit rot.""}",
+DATA/Alternaria/IMG_20230916_113144_1.jpg,Alternaria,A,hi,gemini-3.5-flash,A,"इस अनार के फल पर अल्टरनेरिया फल सड़न (Alternaria fruit rot) के लक्षण हैं, जिसके कारण फल की सतह पर काले-भूरे रंग के धब्बे और सड़न दिखाई दे रही है।","{
+  ""option"": ""A"",
+  ""explanation"": ""इस अनार के फल पर अल्टरनेरिया फल सड़न (Alternaria fruit rot) के लक्षण हैं, जिसके कारण फल की सतह पर काले-भूरे रंग के धब्बे और सड़न दिखाई दे रही है।""
+}",
+DATA/Alternaria/IMG_20230916_113144_1.jpg,Alternaria,A,mr,gemini-3.5-flash,A,चित्रातील डाळिंबाच्या फळावर अल्टरनेरिया फळकूज (Alternaria fruit rot) या रोगाची लक्षणे स्पष्ट दिसत आहेत.,"{
+ ""option"": ""A"",
+ ""explanation"": ""चित्रातील डाळिंबाच्या फळावर अल्टरनेरिया फळकूज (Alternaria fruit rot) या रोगाची लक्षणे स्पष्ट दिसत आहेत.""
+}",
+DATA/Alternaria/IMG_20230916_113142_1.jpg,Alternaria,A,en,gemini-3.5-flash,A,"The pomegranate shows dry, brownish surface rot and discoloration typical of Alternaria fruit rot.","{""option"": ""A"", ""explanation"": ""The pomegranate shows dry, brownish surface rot and discoloration typical of Alternaria fruit rot.""}",

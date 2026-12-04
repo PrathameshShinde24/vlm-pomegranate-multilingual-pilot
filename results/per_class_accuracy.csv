@@ -1,0 +1,11 @@
+model,true_option,English,Hindi,Marathi
+gemini-3.5-flash,Alternaria,100.0,100.0,100.0
+gemini-3.5-flash-lite,Alternaria,3.3,0.0,0.0
+gemini-3.5-flash-lite,Anthracnose,0.0,0.0,0.0
+gemini-3.5-flash-lite,Bact. blight,73.3,96.7,100.0
+gemini-3.5-flash-lite,Cercospora,0.0,0.0,0.0
+gemini-3.5-flash-lite,Healthy,82.6,82.6,78.3
+gemma-4-31b-it,Alternaria,100.0,50.0,100.0
+gemma-4-31b-it,Anthracnose,100.0,100.0,0.0
+gemma-4-31b-it,Bact. blight,0.0,0.0,0.0
+gemma-4-31b-it,Cercospora,100.0,50.0,50.0

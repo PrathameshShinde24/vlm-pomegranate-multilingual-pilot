@@ -1,0 +1,7 @@
+model,comparison,paired_images,only_english_right,only_other_right,p_value_mcnemar_exact
+gemini-3.5-flash-lite,English vs Hindi,142,2,8,0.1094
+gemini-3.5-flash-lite,English vs Marathi,143,2,8,0.1094
+gemma-4-31b-it,English vs Hindi,6,2,0,0.5
+gemma-4-31b-it,English vs Marathi,5,1,0,1.0
+gemini-3.5-flash,English vs Hindi,1,0,0,1.0
+gemini-3.5-flash,English vs Marathi,1,0,0,1.0

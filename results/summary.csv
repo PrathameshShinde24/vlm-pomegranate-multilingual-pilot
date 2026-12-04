@@ -1,0 +1,10 @@
+model,language,n,accuracy_%,macro_f1,invalid_answers_%,explanation_in_right_script_%
+gemini-3.5-flash-lite,English,143,29.37,0.249,0.0,100.0
+gemini-3.5-flash-lite,Hindi,143,33.57,0.253,0.0,100.0
+gemini-3.5-flash-lite,Marathi,143,33.57,0.249,0.0,100.0
+gemma-4-31b-it,English,7,71.43,0.5,0.0,100.0
+gemma-4-31b-it,Hindi,6,50.0,0.347,0.0,100.0
+gemma-4-31b-it,Marathi,6,33.33,0.267,0.0,100.0
+gemini-3.5-flash,English,2,100.0,0.2,0.0,100.0
+gemini-3.5-flash,Hindi,1,100.0,0.2,0.0,100.0
+gemini-3.5-flash,Marathi,1,100.0,0.2,0.0,100.0
